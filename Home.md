@@ -2,6 +2,10 @@
 
 [官方网站](https://tipas.net/zh-CN/)
 
+[镜像网站 1](https://tipasvpn.com/)
+
+[镜像网站 2](https://tipasvpn.ddns.net/)
+
 [下载安装（安卓 苹果 Windows)](https://tipasvpn.com/zh-CN/Download/)
 
 [购买服务](https://tipas-technologies.myshopify.com/zh-cn)

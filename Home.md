@@ -6,7 +6,9 @@
 
 [镜像网站 2](https://tipas.ddns.net/)
 
-[下载安装（安卓 苹果 Windows)](https://tipasvpn.com/zh-CN/Download/)
+[下载安装（安卓 苹果电脑 Windows)](https://tipasvpn.com/zh-CN/Download/)
+
+[下载安装（苹果iOS)](https://apps.apple.com/us/app/skyfire-vpn/id1605401604)
 
 [购买服务 - 使用信用卡或者PayPal](https://tipas-technologies.myshopify.com/zh-cn)
 

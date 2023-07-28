@@ -1,8 +1,8 @@
 [ 神盾 VPN 简介](https://github.com/tipasvpn/vpn/wiki/%E7%A5%9E%E7%9B%BE-VPN-%E7%AE%80%E4%BB%8B)
 
-[官方网站](https://tipas.net/zh-CN/)
+[官方网站](https://cn.tipas.net/)
 
-[镜像网站 1](https://tipasvpn.com/)
+[镜像网站](https://tipasvpn.com/)
 
 [下载安装（安卓 苹果手机 苹果电脑 Windows)](https://tipasvpn.com/download/)
 

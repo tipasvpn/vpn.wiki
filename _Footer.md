@@ -1,5 +1,5 @@
 
-[神盾 VPN](/tipasvpn/vpn/wiki/%E7%A5%9E%E7%9B%BE-VPN)
+[神盾 VPN 简介](/tipasvpn/vpn/wiki/神盾-VPN-简介)
 
 [VPN的误解之一：保证安全](/tipasvpn/vpn/wiki/VPN%E7%9A%84%E8%AF%AF%E8%A7%A3%E4%B9%8B%E4%B8%80%EF%BC%9A%E4%BF%9D%E8%AF%81%E5%AE%89%E5%85%A8)
 
